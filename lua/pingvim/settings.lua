@@ -1,5 +1,6 @@
 vim.g.mapleader = " "
 vim.o.number = true
+vim.opt.termguicolors = true
 vim.wo.wrap = false
 
 local set = vim.opt
