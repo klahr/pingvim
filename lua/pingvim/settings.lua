@@ -21,3 +21,9 @@ set.expandtab = false
 set.autoindent = true
 set.copyindent = true
 set.whichwrap = "<,>,h,l"
+
+-- coc
+vim.opt.backup = false
+vim.opt.writebackup = false
+vim.opt.updatetime = 300
+vim.opt.signcolumn = "yes"
