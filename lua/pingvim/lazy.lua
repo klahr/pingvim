@@ -21,7 +21,6 @@ require("lualine").setup()
 require("bufferline").setup()
 require("gitsigns").setup()
 require("dapui").setup()
-require("go").setup()
 
 -- Dap
 local dap_ok, dap = pcall(require, "dap")
