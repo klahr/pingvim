@@ -1,5 +1,4 @@
-# Pingvim
-A Neovim config.
+![Logo](logo.png)
 
 ```bash
 mkdir -p ~/.config/nvim
