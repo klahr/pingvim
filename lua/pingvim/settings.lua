@@ -1,4 +1,5 @@
 vim.g.mapleader = " "
+vim.o.clipboard = "unnamedplus"
 vim.o.number = true
 vim.opt.termguicolors = true
 vim.wo.wrap = false
