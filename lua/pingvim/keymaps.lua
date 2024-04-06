@@ -1,6 +1,7 @@
 local map = vim.keymap.set
 map("n", "<leader>v", "<cmd>vsplit<CR>")
 map("n", "<leader>h", "<cmd>split<CR>")
+map("n", "<leader>c", "<cmd>enew | bd # | bprevious | bd #<CR>")
 map("n", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "jk", "<esc>")
