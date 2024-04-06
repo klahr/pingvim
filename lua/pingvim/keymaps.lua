@@ -27,6 +27,14 @@ map("n", "gi", "<Plug>(coc-implementation)", {silent = true})
 map("n", "gr", "<Plug>(coc-references)", {silent = true})
 map("n", "<leader>r", "<Plug>(coc-rename)", {silent = true})
 
+-- Dap
+map("n", "<F5>", "<cmd>DapContinue<CR>")
+map("n", "<S-F5>", "<cmd>DapTerminate<CR>")
+map("n", "<F9>", "<cmd>DapToggleBreakpoint<CR>")
+map("n", "<F10>", "<cmd>DapStepOver<CR>")
+map("n", "<F11>", "<cmd>DapStepInto<CR>")
+map("n", "<S-F11>", "<cmd>DapStepOut<CR>")
+
 -- Lazygit
 map("n", "<leader>gg", "<cmd>LazyGit<CR>")
 

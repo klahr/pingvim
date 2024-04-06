@@ -28,3 +28,7 @@ vim.opt.backup = false
 vim.opt.writebackup = false
 vim.opt.updatetime = 300
 vim.opt.signcolumn = "yes"
+
+-- Dap
+vim.fn.sign_define("DapBreakpoint", {text="", texthl="Error", linehl="", numhl=""})
+vim.fn.sign_define('DapStopped', {text = '', texthl = "", linehl = 'CursorLine', numhl = ''})
