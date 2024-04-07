@@ -35,6 +35,9 @@ map("n", "<F10>", "<cmd>DapStepOver<CR>")
 map("n", "<F11>", "<cmd>DapStepInto<CR>")
 map("n", "<S-F11>", "<cmd>DapStepOut<CR>")
 
+-- Flog
+map("n", "<leader>gf", "<cmd>Flog<CR>")
+
 -- Lazygit
 map("n", "<leader>gg", "<cmd>LazyGit<CR>")
 
