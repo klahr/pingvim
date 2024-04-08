@@ -10,7 +10,10 @@ map("n", "<C-h>", "<C-w>h", {silent = true, noremap = true})
 map("n", "<C-j>", "<C-w>j", {silent = true, noremap = true})
 map("n", "<C-k>", "<C-w>k", {silent = true, noremap = true})
 map("n", "<C-l>", "<C-w>l", {silent = true, noremap = true})
-
+map("n", "<C-Up>", ":resize +2<CR>", {silent = true, noremap = true})
+map("n", "<C-Down>", ":resize -2<CR>", {silent = true, noremap = true})
+map("n", "<C-Left>", ":vertical resize -2<CR>", {silent = true, noremap = true})
+map("n", "<C-Right>", ":vertical resize +2<CR>", {silent = true, noremap = true})
 -- Bufferline
 map("n", "<leader>h", "<cmd>BufferLineCyclePrev<CR>")
 map("n", "<leader>l", "<cmd>BufferLineCycleNext<CR>")
