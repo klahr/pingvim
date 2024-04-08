@@ -2,13 +2,14 @@ local map = vim.keymap.set
 map("n", "<leader>v", "<cmd>vsplit<CR>")
 map("n", "<leader>h", "<cmd>split<CR>")
 map("n", "<leader>c", "<cmd>enew | bd # | bprevious | bd #<CR>")
+map("n", "<leader>n", "<cmd>enew<CR>")
 map("n", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "jk", "<esc>")
 
 -- Bufferline
-map("n", "<leader>p", "<cmd>BufferLineCyclePrev<CR>")
-map("n", "<leader>n", "<cmd>BufferLineCycleNext<CR>")
+map("n", "<leader>h", "<cmd>BufferLineCyclePrev<CR>")
+map("n", "<leader>l", "<cmd>BufferLineCycleNext<CR>")
 
 -- coc
 function _G.check_back_space()
