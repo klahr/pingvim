@@ -12,16 +12,9 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup("pingvim.plugins")
-require("mason").setup()
-require("mason-lspconfig").setup()
 require("mason-nvim-dap").setup({
   ensure_installed = { "delve" }
 })
-require("lualine").setup()
-require("bufferline").setup()
-require("gitsigns").setup()
-require("dapui").setup()
-require("dap-go").setup()
 require("dap.ext.vscode").load_launchjs(nil, {})
 
 local dap, dapui =require("dap"),require("dapui")
