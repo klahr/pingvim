@@ -7,6 +7,7 @@
 * DAP
 * Dashboard
 * eagle.nvim
+* Flog
 * git-blame.nvim
 * gitsigns.nvim
 * lazygit.nvim
@@ -14,11 +15,10 @@
 * mason.nvim
 * Neo-tree.nvim
 * Neovim Tasks
+* nvim-treesitter
 * telescope.nvim
 * toggleterm.nvim
 * Trouble
-* nvim-treesitter
-* Flog
 
 ## Installation
 ```bash

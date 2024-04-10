@@ -16,6 +16,8 @@ require("mason-nvim-dap").setup({
   ensure_installed = { "delve" }
 })
 require("dap.ext.vscode").load_launchjs(nil, {})
+require'lspconfig'.clangd.setup {}
+require'lspconfig'.gopls.setup {}
 
 local dap, dapui =require("dap"),require("dapui")
 dap.listeners.after.event_initialized["dapui_config"]=function()
