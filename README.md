@@ -33,3 +33,14 @@ sudo pacman -S ccls
 
 ## Custom user settings
 Create a `~/.config/nvim/user.lua` and add your settings.
+
+### Autoformat Go files on save
+```lua
+-- Format Go files on save.
+vim.cmd [[
+  augroup GoAutoFmt
+    autocmd!
+    autocmd BufWritePre *.go lua vim.lsp.buf.format { async = true }
+  augroup END
+]]
+```
