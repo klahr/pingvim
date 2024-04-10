@@ -16,6 +16,7 @@
 * Neovim Tasks
 * telescope.nvim
 * toggleterm.nvim
+* Trouble
 * nvim-treesitter
 * Flog
 

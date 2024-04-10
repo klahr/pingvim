@@ -58,3 +58,6 @@ map("n", "<C-p>", "<cmd>Telescope find_files<CR>")
 
 -- ToggleTerm
 map("n", "<leader>t", "<cmd>ToggleTerm<CR>")
+
+-- Trouble
+map("n", "<leader>i", "<cmd>TroubleToggle<CR>")
