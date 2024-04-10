@@ -30,5 +30,5 @@ git clone https://git.sr.ht/~klahr/pingvim ~/.config/nvim
 sudo pacman -S ccls
 ```
 
-## Custom user settings.
+## Custom user settings
 Create a `~/.config/nvim/user.lua` and add your settings.
