@@ -2,6 +2,11 @@ require("pingvim.settings")
 require("pingvim.keymaps")
 require("pingvim.lazy")
 
+vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
+  pattern = "Jenkinsfile",
+  command = "set filetype=groovy"
+})
+
 local user_config_path = vim.fn.stdpath('config') .. '/user.lua'
 if vim.fn.filereadable(user_config_path) == 1 then
     dofile(user_config_path)
