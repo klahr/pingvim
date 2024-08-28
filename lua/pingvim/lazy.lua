@@ -11,7 +11,21 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
-require("lazy").setup("pingvim.plugins")
+local function safe_require(module_name)
+  local ok, module = pcall(require, module_name)
+  if ok then
+    return module
+  else
+    return {}
+  end
+end
+
+local default_plugins = safe_require("pingvim.plugins")
+local user_plugins = safe_require("user.plugins")
+
+local plugins = vim.tbl_deep_extend("force", default_plugins, user_plugins)
+
+require("lazy").setup(plugins)
 require("mason-nvim-dap").setup({
   ensure_installed = { "delve" }
 })
@@ -19,7 +33,7 @@ require("dap.ext.vscode").load_launchjs(nil, {})
 require'lspconfig'.clangd.setup {}
 require'lspconfig'.gopls.setup {}
 
-local dap, dapui =require("dap"),require("dapui")
+local dap, dapui = require("dap"), require("dapui")
 dap.listeners.after.event_initialized["dapui_config"]=function()
   dapui.open()
 end
