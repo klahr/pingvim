@@ -170,4 +170,11 @@ return {
       "tpope/vim-fugitive",
     },
   },
+  {
+    "smoka7/hop.nvim",
+    branch = "master",
+    opts = {
+        keys = 'etovxqpdygfblzhckisuran'
+    }
+  },
 }

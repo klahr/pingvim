@@ -43,6 +43,9 @@ map("n", "<F10>", "<cmd>DapStepOver<CR>")
 map("n", "<F11>", "<cmd>DapStepInto<CR>")
 map("n", "<S-F11>", "<cmd>DapStepOut<CR>")
 
+-- Hop
+map("n", "<leader>jj", "<cmd>HopWord<CR>")
+
 -- Flog
 map("n", "<leader>gf", "<cmd>Flog<CR>")
 
