@@ -61,7 +61,7 @@ map("n", "<C-p>", "<cmd>Telescope find_files<CR>")
 
 -- ToggleTerm
 map("n", "<leader>t", "<cmd>ToggleTerm<CR>")
-map("t", "<Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })
+map("t", "<Esc><Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })
 
 -- Trouble
 map("n", "<leader>i", "<cmd>TroubleToggle<CR>")
