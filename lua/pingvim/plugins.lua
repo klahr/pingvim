@@ -1,5 +1,8 @@
 return {
   {
+    "mcchrish/nnn.vim"
+  },
+  {
     "akinsho/bufferline.nvim",
     config = function()
       require("bufferline").setup {}
