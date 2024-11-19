@@ -8,6 +8,11 @@ vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
   command = "set filetype=groovy"
 })
 
+vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
+  pattern = "*.tf",
+  command = "set filetype=tf"
+})
+
 local user_config_path = vim.fn.stdpath('config') .. '/lua/user/init.lua'
 if vim.fn.filereadable(user_config_path) == 1 then
     dofile(user_config_path)
