@@ -3,6 +3,7 @@ map("n", "<leader>v", "<cmd>vsplit<CR>")
 map("n", "<leader>h", "<cmd>split<CR>")
 map("n", "<leader>c", "<cmd>enew | bd # | bprevious | bd #<CR>")
 map("n", "<leader>n", "<cmd>enew<CR>")
+map("n", "<leader>cwd", "<cmd>cd %:p:h<CR>")
 map("n", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "<C-s>", "<esc><cmd>w<CR>")
 map("i", "jk", "<esc>")
@@ -54,6 +55,9 @@ map("n", "<leader>gg", "<cmd>LazyGit<CR>")
 
 -- Neotree
 map("n", "<leader>o", "<cmd>Neotree<CR>")
+
+-- Nnn
+map("n", "<leader>ff", "<cmd>NnnPicker<CR>")
 
 -- Telescope
 map("n", "<C-f>", "<cmd>Telescope live_grep<CR>")
