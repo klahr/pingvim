@@ -62,10 +62,8 @@ map("n", "<leader>ff", "<cmd>NnnPicker<CR>")
 -- Telescope
 map("n", "<C-f>", "<cmd>Telescope live_grep<CR>")
 map("n", "<C-p>", "<cmd>Telescope find_files<CR>")
+map("n", "<leader>i", "<cmd>Telescope diagnostics<CR>")
 
 -- ToggleTerm
 map("n", "<leader>t", "<cmd>ToggleTerm<CR>")
 map("t", "<Esc><Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })
-
--- Trouble
-map("n", "<leader>i", "<cmd>TroubleToggle<CR>")

@@ -31,7 +31,6 @@ git clone https://git.sr.ht/~klahr/pingvim ~/.config/nvim
 * nvim-treesitter
 * telescope.nvim
 * toggleterm.nvim
-* Trouble
 
 ```bash
 # For C++ code completion

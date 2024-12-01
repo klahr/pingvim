@@ -154,14 +154,6 @@ return {
     "nvim-treesitter/nvim-treesitter"
   },
   {
-    "folke/trouble.nvim",
-    dependencies = {
-      "nvim-tree/nvim-web-devicons"
-    },
-    opts = {
-    },
-  },
-  {
     "rbong/vim-flog",
     lazy = true,
     cmd = {
