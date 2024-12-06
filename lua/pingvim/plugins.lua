@@ -3,6 +3,10 @@ return {
     "mcchrish/nnn.vim"
   },
   {
+    'stevearc/overseer.nvim',
+    opts = {},
+  },
+  {
     "akinsho/bufferline.nvim",
     config = function()
       require("bufferline").setup {}
@@ -37,6 +41,9 @@ return {
       "mfussenegger/nvim-dap",
       "nvim-neotest/nvim-nio"
     }
+  },
+  {
+    "theHamsta/nvim-dap-virtual-text"
   },
   {
     "nvimdev/dashboard-nvim",

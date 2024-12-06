@@ -48,3 +48,16 @@ end
 dap.listeners.before.event_exited["dapui_config"]=function()
   dapui.close()
 end
+
+require("dap").adapters.codelldb = {
+  type = "server",
+  port = "${port}",
+    executable = {
+      command = "codelldb",
+      args = { "--port", "${port}" },
+  },
+}
+
+require("nvim-dap-virtual-text").setup {
+  virt_text_pos = vim.fn.has 'nvim-0.10' == 1 and 'eol',
+}
