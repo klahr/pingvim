@@ -43,7 +43,13 @@ return {
     }
   },
   {
-    "theHamsta/nvim-dap-virtual-text"
+    "theHamsta/nvim-dap-virtual-text",
+    opts = {
+      enabled = true,
+      enabled_commands = true,
+      highlight_changed_variables = true,
+      show_stop_reason = true,
+	}
   },
   {
     "nvimdev/dashboard-nvim",
