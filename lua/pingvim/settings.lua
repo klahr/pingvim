@@ -2,6 +2,7 @@ vim.g.mapleader = " "
 vim.o.clipboard = "unnamedplus"
 vim.o.mousemoveevent = true
 vim.o.number = true
+vim.opt.conceallevel = 0
 vim.opt.ignorecase = true
 vim.opt.termguicolors = true
 vim.wo.wrap = false
