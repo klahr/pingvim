@@ -28,6 +28,7 @@ git clone https://git.sr.ht/~klahr/pingvim ~/.config/nvim
 * mason.nvim
 * Neo-tree.nvim
 * Neovim Tasks
+* nvim-comment
 * nvim-treesitter
 * telescope.nvim
 * toggleterm.nvim
