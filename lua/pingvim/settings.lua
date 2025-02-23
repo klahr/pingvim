@@ -2,9 +2,6 @@ vim.g.mapleader = " "
 vim.o.clipboard = "unnamedplus"
 vim.o.mousemoveevent = true
 vim.o.number = true
-vim.opt.conceallevel = 0
-vim.opt.ignorecase = true
-vim.opt.termguicolors = true
 vim.wo.wrap = false
 
 local set = vim.opt
@@ -17,13 +14,16 @@ set.listchars = {
   trail = "~",
   space = "·",
 }
-set.relativenumber = false
-set.tabstop = 4
-set.softtabstop = 4
-set.shiftwidth = 4
-set.expandtab = false
 set.autoindent = true
+set.conceallevel = 0
 set.copyindent = true
+set.expandtab = false
+set.ignorecase = true
+set.relativenumber = false
+set.shiftwidth = 4
+set.softtabstop = 4
+set.tabstop = 4
+set.termguicolors = true
 set.whichwrap = "<,>,h,l"
 
 -- coc
