@@ -9,6 +9,16 @@ vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
 })
 
 vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
+  pattern = "*.ax",
+  command = "set filetype=axiom"
+})
+
+vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
+  pattern = "*.qd",
+  command = "set filetype=quadrate"
+})
+
+vim.api.nvim_create_autocmd({"BufRead", "BufNewFile"}, {
   pattern = "*.tf",
   command = "set filetype=tf"
 })
