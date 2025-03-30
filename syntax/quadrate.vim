@@ -3,7 +3,7 @@ if exists("b:current_syntax")
 endif
 
 syntax keyword axiomKeyword use fn const
-syntax keyword axiomType abs add chs clear dec div dup inc inv je jg jge jl jle jmp jne jnz jz mul over pop print push read return rot set_a set_b set_c set_d sub swap write
+syntax keyword axiomType abs add chs clear dec div dup inc inv je jg jge jl jle jmp jne jnz jz mul over pop print push read return rot sq sqrt sub swap write
 syntax match axiomComment /\/\/.*/
 syntax match axiomFunction /\<fn\s\+\zs\w\+\>/
 syntax match axiomIdentifier /\w\+\(::\w\+\)*\>/
