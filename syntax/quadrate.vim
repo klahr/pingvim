@@ -2,8 +2,8 @@ if exists("b:current_syntax")
     finish
 endif
 
-syntax keyword axiomKeyword use fn const
-syntax keyword axiomType abs acos add asin atan avg cb cbrt ceil clear cos dec defer depth div dup error eval floor inc inv je jg jge jl jle jmp jne jnz jz ln log10 mark max min mod mul neg nip over pick pop pow print push read reduce return revert roll rot rot2 round scale sin sq sqrt sub sum swap tan tuck write
+syntax keyword axiomKeyword use fn const __c
+syntax keyword axiomType abs acos add asin atan avg cb cbrt call ceil clear cos dec defer depth div dup end error eval floor for inc inv je jez jg jge jgez jl jlz jle jlez jmp jne jnz jz ln log10 mark max min mod mul neg nip over pick pop pow print push read reduce return revert roll rot rot2 round scale sin sq sqrt sub sum swap tan tuck within write
 syntax match axiomComment /\/\/.*/
 syntax match axiomFunction /\<fn\s\+\zs\w\+\>/
 syntax match axiomIdentifier /\w\+\(::\w\+\)*\>/
