@@ -26,6 +26,13 @@ set.tabstop = 4
 set.termguicolors = true
 set.whichwrap = "<,>,h,l"
 
+vim.api.nvim_create_autocmd({ "BufWinEnter", "FileType" }, {
+  pattern = "*",
+  callback = function()
+    vim.wo.conceallevel = 0
+  end,
+})
+
 -- coc
 vim.opt.backup = false
 vim.opt.writebackup = false
