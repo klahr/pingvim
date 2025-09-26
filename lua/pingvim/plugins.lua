@@ -16,7 +16,8 @@ return {
   },
   {
     "neoclide/coc.nvim",
-    branch = "release"
+    branch = "release",
+    build = "npm ci"
   },
   {
     "catppuccin/nvim",

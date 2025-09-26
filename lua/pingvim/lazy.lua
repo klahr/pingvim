@@ -23,7 +23,13 @@ end
 local default_plugins = safe_require("pingvim.plugins")
 local user_plugins = safe_require("user.plugins")
 
-local plugins = vim.tbl_deep_extend("force", default_plugins, user_plugins)
+local plugins = {}
+for _, plugin in ipairs(default_plugins) do
+  table.insert(plugins, plugin)
+end
+for _, plugin in ipairs(user_plugins) do
+  table.insert(plugins, plugin)
+end
 
 require("lazy").setup(plugins)
 require("mason-nvim-dap").setup({
