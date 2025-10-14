@@ -71,4 +71,4 @@ map("n", "<leader>i", "<cmd>Telescope diagnostics<CR>")
 
 -- ToggleTerm
 map("n", "<leader>t", "<cmd>ToggleTerm<CR>")
-map("t", "<Esc><Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })
+map("t", "<Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })

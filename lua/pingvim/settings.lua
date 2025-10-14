@@ -42,3 +42,10 @@ vim.opt.signcolumn = "yes"
 -- Dap
 vim.fn.sign_define("DapBreakpoint", {text="", texthl="Error", linehl="", numhl=""})
 vim.fn.sign_define('DapStopped', {text = '', texthl = "", linehl = 'CursorLine', numhl = ''})
+
+vim.api.nvim_create_autocmd("TermOpen", {
+  pattern = "*lazygit*",
+  callback = function()
+    vim.keymap.set('t', '<Esc>', '<C-\\><C-n>:q<CR>', { buffer = true })
+  end
+})
