@@ -36,13 +36,23 @@ require("mason-nvim-dap").setup({
   ensure_installed = { "delve" }
 })
 require("dap.ext.vscode").load_launchjs(nil, {})
-require'lspconfig'.clangd.setup {}
-require'lspconfig'.gopls.setup {
+vim.lsp.config.clangd = {
+  cmd = { 'clangd' },
+  filetypes = { 'c', 'cpp', 'objc', 'objcpp' },
+  root_markers = { 'compile_commands.json', '.git' },
+}
+vim.lsp.enable('clangd')
+
+vim.lsp.config.gopls = {
+  cmd = { 'gopls' },
+  filetypes = { 'go', 'gomod', 'gowork', 'gotmpl' },
+  root_markers = { 'go.work', 'go.mod', '.git' },
   on_attach = function(client, bufnr)
     vim.api.nvim_buf_set_option(bufnr, 'omnifunc', 'v:lua.vim.lsp.omnifunc')
     vim.api.nvim_command [[autocmd BufWritePre *.go lua vim.lsp.buf.format()]]
   end,
 }
+vim.lsp.enable('gopls')
 
 local dap, dapui = require("dap"), require("dapui")
 dap.listeners.after.event_initialized["dapui_config"]=function()
