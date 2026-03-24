@@ -50,7 +50,7 @@ return {
       enabled_commands = true,
       highlight_changed_variables = true,
       show_stop_reason = true,
-	}
+    }
   },
   {
     "nvimdev/dashboard-nvim",
@@ -187,13 +187,13 @@ return {
     "smoka7/hop.nvim",
     branch = "master",
     opts = {
-        keys = 'etovxqpdygfblzhckisuran'
+      keys = 'etovxqpdygfblzhckisuran'
     }
   },
   {
     "terrortylor/nvim-comment",
     config = function()
-	  require("nvim_comment").setup()
-	end,
+      require("nvim_comment").setup()
+    end,
   },
 }
