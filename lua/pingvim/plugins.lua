@@ -169,7 +169,9 @@ return {
     config = true
   },
   {
-    "nvim-treesitter/nvim-treesitter"
+    "nvim-treesitter/nvim-treesitter",
+    branch = "main",
+    build = ":TSUpdate"
   },
   {
     "rbong/vim-flog",
