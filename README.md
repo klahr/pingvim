@@ -11,7 +11,7 @@ Pingvim is a lightweight configuration for Neovim.
 ## 🛠 Installation
 ```bash
 mkdir -p ~/.config/nvim
-git clone https://git.sr.ht/~klahr/pingvim ~/.config/nvim
+git clone https://github.com/klahr/pingvim ~/.config/nvim
 ```
 
 ## 💥 Plugins
